@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "name": "Wireless Headphones",
+      "price": 79,
+      "image": "https://picsum.photos/id/20/300/300",
+      "rating": 4.5,
+      "reviews": 234,
+      "product_type": "electronics"
+    },
+    {
+      "name": "Smart Watch",
+      "price": 129,
+      "image": "https://picsum.photos/id/60/300/300",
+      "rating": 4.8,
+      "reviews": 189,
+      "product_type": "electronics"
+    },
+    {
+      "name": "Laptop Backpack",
+      "price": 49,
+      "image": "https://picsum.photos/id/201/300/300",
+      "rating": 4.3,
+      "reviews": 98,
+      "product_type": "fashion"
+    },
+    {
+      "name": "Minimal Desk Lamp",
+      "price": 39,
+      "image": "https://picsum.photos/id/251/300/300",
+      "rating": 4.6,
+      "reviews": 67,
+      "product_type": "electronics"
+    },
+    {
+      "name": "Mechanical Keyboard",
+      "price": 89,
+      "image": "https://picsum.photos/id/180/300/300",
+      "rating": 4.9,
+      "reviews": 312,
+      "product_type": "electronics"
+    },
+    {
+      "name": "Wireless Mouse",
+      "price": 29,
+      "image": "https://picsum.photos/id/367/300/300",
+      "rating": 4.4,
+      "reviews": 145,
+      "product_type": "fashion"
+    }
+  ]
+}

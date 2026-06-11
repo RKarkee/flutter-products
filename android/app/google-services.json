@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1000208885896",
+    "project_id": "simple-app-product",
+    "storage_bucket": "simple-app-product.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000208885896:android:9ad0fcc2be0504ec47173d",
+        "android_client_info": {
+          "package_name": "com.simple.products"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7k_Kf6zKPgyLnr7312XRQpeb571hM2Qg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
